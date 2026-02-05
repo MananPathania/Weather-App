@@ -1,0 +1,163 @@
+.weather{
+place-self: center;
+padding: 60px;
+border-radius: 10px;
+background: linear-gradient(45deg, #00c6ff, #0072ff);
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.search-bar{
+    display: flex;
+    align-items: center;
+    border-radius: 15px;
+    gap: 15px;
+}
+.search-bar input{
+    padding: 25px;
+    border: none;
+    height: 50px;
+    outline: none;
+    font-size: 18px;
+    color: #626262;
+    background: #ebfffc;
+    font-size: 18px;
+    border-radius: 10px;
+}
+.search-bar img{
+    width: 30px;
+    height: 35px;
+   border-radius: 50%;
+   background:#ebfffc ;
+   cursor: pointer;
+}
+.weather-icon{
+    width: 150px;
+    
+    margin: 20px 0;
+}
+.temperature{
+    font-size: 50px;
+    color: #fff;
+    margin: 0;
+    line-height: 1;
+}
+.city{
+    font-size: 30px;
+    color: #fff;
+    margin: 0;
+    line-height: 1;
+}
+      .weather-details{
+        display: flex;
+        gap: 20px;
+        margin-top: 20px;
+        width: 100%;
+        color: #fff;
+        justify-content: space-between;
+      }
+      .weather-details .col {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        font-size: 20px;
+
+      }
+        .weather-details .col span {
+                font-size: 16px;
+            display: block;
+        }
+        .weather-details .col .img {
+            width: 30px;
+            margin-top: 10px;
+        }
+      
+@media (max-width: 768px) {
+  .weather {
+    padding: 40px;
+    width: 90%;
+  }
+
+  .search-bar {
+    gap: 10px;
+  }
+
+  .search-bar input {
+    padding: 15px;
+    font-size: 16px;
+  }
+
+  .temperature {
+    font-size: 40px;
+  }
+
+  .city {
+    font-size: 24px;
+  }
+
+  .weather-icon {
+    width: 120px;
+  }
+
+  .weather-details {
+    gap: 15px;
+  }
+
+  .weather-details .col {
+    font-size: 18px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .weather {
+    padding: 25px;
+    border-radius: 8px;
+  }
+
+  .search-bar {
+    flex-direction: row;
+    width: 100%;
+  }
+
+  .search-bar input {
+    width: 100%;
+    height: 45px;
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .search-bar img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .weather-icon {
+    width: 100px;
+  }
+
+  .temperature {
+    font-size: 32px;
+  }
+
+  .city {
+    font-size: 20px;
+  }
+
+  .weather-details {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+
+  .weather-details .col {
+    align-items: center;
+    font-size: 16px;
+  }
+
+  .weather-details .col span {
+    font-size: 14px;
+    text-align: center;
+  }
+}
